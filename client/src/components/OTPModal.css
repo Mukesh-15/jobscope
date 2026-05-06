@@ -1,0 +1,109 @@
+.otp-modal {
+  position: relative;
+  max-width: 400px;
+}
+
+.otp-header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.otp-icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+  animation: float 3s ease-in-out infinite;
+}
+
+.otp-header h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-sm);
+}
+
+.otp-header p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.otp-header strong {
+  color: var(--color-primary-light);
+}
+
+.otp-inputs {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: center;
+  margin-bottom: var(--space-md);
+}
+
+.otp-input {
+  width: 48px;
+  height: 56px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: var(--font-display);
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  outline: none;
+  transition: all var(--transition-fast);
+  caret-color: var(--color-primary);
+}
+
+.otp-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.2);
+  background: rgba(108, 99, 255, 0.08);
+}
+
+.otp-input.filled {
+  border-color: var(--border-medium);
+  background: rgba(108, 99, 255, 0.1);
+  color: var(--color-primary-light);
+}
+
+.otp-input.error {
+  border-color: var(--color-error);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+}
+
+.otp-input:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.otp-error {
+  text-align: center;
+  color: var(--color-error);
+  font-size: 0.85rem;
+  margin-bottom: var(--space-md);
+}
+
+.otp-resend {
+  text-align: center;
+  margin-top: var(--space-lg);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.otp-close {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+.otp-close:hover {
+  color: var(--text-primary);
+  background: var(--bg-card);
+}
+
+@media (max-width: 400px) {
+  .otp-input { width: 42px; height: 48px; font-size: 1.25rem; }
+  .otp-inputs { gap: 6px; }
+}

@@ -1,0 +1,106 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# JobScope — .gitignore
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.env
+
+# ── Node / npm ────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+
+# ── Build Outputs ─────────────────────────────────────────────────────────────
+dist/
+build/
+.vite/
+client/dist/
+client/build/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+ml-service/venv/
+ml-service/.venv/
+venv/
+.venv/
+ENV/
+env/
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Python test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── File Uploads ──────────────────────────────────────────────────────────────
+server/uploads/*
+!server/uploads/.gitkeep
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+server/logs/
+ml-service/logs/
+
+# ── OS Files ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editors & IDEs ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+
+# ── React / Vite ──────────────────────────────────────────────────────────────
+client/.env
+client/.env.*
+!client/.env.example
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+coverage/
+*.lcov
+.nyc_output/
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.temp
+.cache/

@@ -1,0 +1,95 @@
+.upload-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.upload-section h3 {
+  margin-bottom: var(--space-lg);
+  font-size: 1.1rem;
+}
+
+.current-resume {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: rgba(108, 99, 255, 0.07);
+  border: 1px solid rgba(108, 99, 255, 0.15);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-md);
+  font-size: 1.5rem;
+}
+.current-resume > span { flex-shrink: 0; }
+.current-resume strong { display: block; font-size: 0.9rem; color: var(--text-primary); }
+.current-resume p { color: var(--text-muted); font-size: 0.8rem; margin: 0; }
+
+.extracted-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.extracted-card { animation: slideUp 0.3s ease; }
+
+.extracted-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+.extracted-header h3 { font-size: 1.05rem; }
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  text-align: center;
+}
+
+.exp-stat {
+  padding: var(--space-md);
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.exp-number {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-family: var(--font-display);
+  color: var(--color-primary-light);
+  text-transform: capitalize;
+}
+
+.exp-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.upload-tip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: 1.5rem;
+  background: rgba(16, 185, 129, 0.06);
+  border-color: rgba(16, 185, 129, 0.15) !important;
+}
+.upload-tip > span { flex-shrink: 0; }
+.upload-tip p { color: var(--text-secondary); font-size: 0.875rem; margin: 0; }
+.upload-tip strong { color: var(--color-primary-light); }
+
+@media (max-width: 768px) {
+  .upload-layout { grid-template-columns: 1fr; }
+  .experience-grid { grid-template-columns: repeat(3, 1fr); }
+}
